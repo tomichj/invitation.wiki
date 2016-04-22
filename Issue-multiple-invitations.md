@@ -1,4 +1,4 @@
-You can issue multiple invitations to the same resource at once.
+You can issue multiple invitations to the same resource at once. The field `email` becomes `emails`, and set `multiple:true`.
 
 ```erb
 <div id="invitation" class="new">
@@ -11,9 +11,14 @@ You can issue multiple invitations to the same resource at once.
       <%= f.hidden_field :invitable_id, value: @invite.invitable_id %>
       <%= f.hidden_field :invitable_type, value: @invite.invitable_type %>
 
-      <%= email_field_tag 'invite[emails][]' %>
-      <%= email_field_tag 'invite[emails][]' %>
-      <%= email_field_tag 'invite[emails][]' %>
+      <%= f.label :emails %>
+      <%= f.email_field :emails, multiple: true %>
+
+      <%= f.label :emails %>
+      <%= f.email_field :emails, multiple: true %>
+
+      <%= f.label :emails %>
+      <%= f.email_field :emails, multiple: true %>
 
       <%= f.submit 'Send' %>
   <% end %>

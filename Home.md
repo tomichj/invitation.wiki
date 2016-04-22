@@ -1,1 +1,6 @@
-Welcome to the invitation wiki!
+Welcome to the invitation wiki.
+
+## Basics
+
+* [Basic Installation](https://github.com/tomichj/authenticate)
+* [Issue Multiple Invitations](https://github.com/tomichj/invitation/wiki/Issue-multiple-invitations)
